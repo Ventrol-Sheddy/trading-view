@@ -1,0 +1,70 @@
+body{
+background-color: white;
+}
+.zanziba{
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 130px;
+    text-align: center;
+
+}
+.zanziba :hover{
+    transform: translateY(-5px);
+}
+.kenya{
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 130px;
+    text-align: center;
+
+}
+.kenya :hover{
+    transform: translateY(-5px);
+}
+.uganda{
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 130px;
+    text-align: center;
+
+}
+.uganda :hover{
+    transform: translateY(-5px);
+}
+.somalia{
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 130px;
+    text-align: center;
+
+}
+.somalia :hover{
+    transform: translateY(-5px);
+}
+.congo{
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 130px;
+    text-align: center;
+
+}
+.congo :hover{
+    transform: translateY(-5px);
+}
+#head{
+    color: red;
+}
+#dollors{
+    color: green;
+}
+#email{
+    color: blue;
+}
+footer{
+    text-align: center;
+}
+header{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
